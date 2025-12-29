@@ -1,0 +1,6 @@
+module Pods_Giftee {
+  umbrella header "Pods-Giftee-umbrella.h"
+
+  export *
+  module * { export * }
+}
